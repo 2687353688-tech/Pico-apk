@@ -1,0 +1,12 @@
+.gradle/
+/build/
+/launcher/build/
+/unityLibrary/build/
+local.properties
+.idea/
+.cxx/
+*.keystore
+*.jks
+*.apk
+*.aab
+*.iml

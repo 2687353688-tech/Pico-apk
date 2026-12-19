@@ -1,0 +1,11 @@
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.10.1'
+    }
+}
+
+def sdkPath = System.getenv('ANDROID_HOME') ?: System.getenv('ANDROID_SDK_ROOT')
+def platform = sdkPath ? [36, 35, 34].find { new File(sdkPath, "platforms/android-$it/android.jar").isFile() } : null
+ext.compileApi = platform ?: 36
+ext.useTools36 = sdkPath && new File(sdkPath, 'build-tools/36.0.0/source.properties').isFile()
