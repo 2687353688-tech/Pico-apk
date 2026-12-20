@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Keep the original circular artwork inside the 66 dp safe zone of the 108 dp layer. -->
-<inset xmlns:android="http://schemas.android.com/apk/res/android"
-    android:drawable="@mipmap/limino_hd"
-    android:inset="19.45%" />
