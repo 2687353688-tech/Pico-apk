@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="mipmap" name="app_icon">@mipmap/limino_hd</item>
+    <item type="mipmap" name="app_icon_round">@mipmap/limino_hd</item>
+    <color name="limino_background">#EF2181</color>
+</resources>
